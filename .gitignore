@@ -1,33 +1,25 @@
-# Gradle files
+# Gradle
 .gradle/
 build/
 
-# Local configuration file (sdk path, etc)
-local.properties
-
-# Log/OS Files
-*.log
-
-# Android Studio generated files and folders
-captures/
-.externalNativeBuild/
-.cxx/
-*.apk
-output.json
-
-# IntelliJ
-*.iml
+# Android Studio
 .idea/
-misc.xml
-deploymentTargetDropDown.xml
-render.experimental.xml
+*.iml
 
-# Keystore files
-*.jks
-*.keystore
-
-# Google Services (e.g. APIs or Firebase)
+# Firebase
 google-services.json
 
-# Android Profiling
-*.hprof
+# Local properties
+local.properties
+
+# OS-specific
+.DS_Store
+
+# Captures
+captures/
+
+# Proguard
+proguard-rules.pro
+
+# Other unwanted files
+*.apk

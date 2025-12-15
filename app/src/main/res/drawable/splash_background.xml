@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Background color or image -->
+    <item android:drawable="@android:color/holo_green_light"/>
+
+    <!-- Welcome message text (transparent gradient overlay) -->
+    <item>
+        <shape xmlns:android="http://schemas.android.com/apk/res/android">
+            <solid android:color="@android:color/transparent"/>
+            <gradient
+                android:startColor="#00000000"
+                android:endColor="#88000000"
+                android:angle="270"/>
+        </shape>
+    </item>
+</layer-list>
